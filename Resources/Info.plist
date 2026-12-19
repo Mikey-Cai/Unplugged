@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleExecutable</key><string>Unplugged</string>
+	<key>CFBundleIconFile</key><string>AppIcon</string>
+	<key>CFBundleIdentifier</key><string>io.github.mikey-cai.unplugged</string>
+	<key>CFBundleName</key><string>Unplugged</string>
+	<key>CFBundleDisplayName</key><string>Unplugged</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleShortVersionString</key><string>1.0</string>
+	<key>CFBundleVersion</key><string>1</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>LSMinimumSystemVersion</key><string>13.0</string>
+	<!-- LSUIElement / LSBackgroundOnly are left out on purpose: while debugging, the Dock tile plugin did not load with LSUIElement set.
+	     The app switches itself to the .prohibited activation policy at runtime instead. -->
+	<key>NSDockTilePlugIn</key><string>StateTile.docktileplugin</string>
+	<key>NSBluetoothAlwaysUsageDescription</key><string>Unplugged connects and disconnects your Bluetooth speaker.</string>
+</dict>
+</plist>
